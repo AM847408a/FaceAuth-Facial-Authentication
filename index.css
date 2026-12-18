@@ -1,0 +1,19 @@
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa;
+}
+
+button {
+  cursor: pointer;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
